@@ -102,7 +102,7 @@ def predict_Attrition_Flag(
 
     x = pd.DataFrame(new_sample)
 
-    with open('E:\Credit_Card_Customers\log_reg_CreditCardCustomers.pkl', 'rb') as f:
+    with open('log_reg_CreditCardCustomers.pkl', 'rb') as f:
         __log_reg = pickle.load(f)
 
     predict = str(__log_reg.predict(x)[0])
